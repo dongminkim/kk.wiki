@@ -11,7 +11,7 @@
 
 - `kk -a`
 
-  <img width="522" alt="screenshot_21" src="https://user-images.githubusercontent.com/1652790/204571432-eaf1a484-2943-4506-8a01-e1f70a17fbc7.png"><br>
+  <img width="522" alt="kk -a" src="https://user-images.githubusercontent.com/1652790/204571432-eaf1a484-2943-4506-8a01-e1f70a17fbc7.png"><br>
 
 - `kk -A`
 
@@ -23,11 +23,11 @@
 
 - `kk -d DIR`
 
-  <img width="521" alt="screenshot_22" src="https://user-images.githubusercontent.com/1652790/204571554-0d2b8a2e-139b-44e5-808c-c4adf0179e7d.png"><br>
+  <img width="521" alt="kk -d DIR" src="https://user-images.githubusercontent.com/1652790/204571554-0d2b8a2e-139b-44e5-808c-c4adf0179e7d.png"><br>
 
 - `kk -a DIR`
 
-  <img width="520" alt="screenshot_24" src="https://user-images.githubusercontent.com/1652790/204571773-9c5f4197-30a8-49f6-9671-29fdaead5007.png"><br>
+  <img width="520" alt="kk -a DIR" src="https://user-images.githubusercontent.com/1652790/204571773-9c5f4197-30a8-49f6-9671-29fdaead5007.png"><br>
 
 - `kk -hSr`
 
